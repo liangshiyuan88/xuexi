@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<style>text{font-family:'Microsoft YaHei','SimHei',sans-serif;fill:#1f2937}.t{font-size:40px;font-weight:700}.s{font-size:24px;fill:#475569}.b{font-size:26px;font-weight:700;fill:#0f172a}.l{font-size:20px;fill:#334155}</style>
+<rect width="1200" height="800" fill="#ffffff"/>
+<text x="600" y="80" text-anchor="middle" class="t">模拟电路的核心逻辑</text>
+<text x="600" y="125" text-anchor="middle" class="s">用元器件控制电压和电流的大小、变化、走向</text>
+<circle cx="600" cy="380" r="115" fill="#e0f2fe" stroke="#0284c7" stroke-width="4"/>
+<text x="600" y="365" text-anchor="middle" class="b">电压 / 电流</text>
+<text x="600" y="400" text-anchor="middle" class="l">控制核心</text>
+<rect x="120" y="300" width="220" height="160" rx="24" fill="#fff7ed" stroke="#f97316" stroke-width="4"/>
+<text x="230" y="365" text-anchor="middle" class="b">稳压</text>
+<text x="230" y="400" text-anchor="middle" class="l">输出稳定电压</text>
+<rect x="490" y="560" width="220" height="150" rx="24" fill="#f0fdf4" stroke="#16a34a" stroke-width="4"/>
+<text x="600" y="625" text-anchor="middle" class="b">放大</text>
+<text x="600" y="660" text-anchor="middle" class="l">小信号控制大信号</text>
+<rect x="860" y="300" width="220" height="160" rx="24" fill="#faf5ff" stroke="#7c3aed" stroke-width="4"/>
+<text x="970" y="365" text-anchor="middle" class="b">滤波</text>
+<text x="970" y="400" text-anchor="middle" class="l">滤除杂波干扰</text>
+<line x1="485" y1="380" x2="345" y2="380" stroke="#0284c7" stroke-width="5"/>
+<polygon points="345,380 365,368 365,392" fill="#0284c7"/>
+<line x1="715" y1="380" x2="855" y2="380" stroke="#0284c7" stroke-width="5"/>
+<polygon points="855,380 835,368 835,392" fill="#0284c7"/>
+<line x1="600" y1="495" x2="600" y2="555" stroke="#0284c7" stroke-width="5"/>
+<polygon points="600,555 588,535 612,535" fill="#0284c7"/>
+<text x="600" y="740" text-anchor="middle" class="s">电阻 · 电容 · 电感 · 二极管 · 三极管 · 运放</text>
+</svg>
